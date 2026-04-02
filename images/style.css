@@ -1,0 +1,176 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+  position: relative;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./Hero-img.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.container h4 {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.container h1 {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 100px;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+.container p {
+  position: relative;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 100;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 40px;
+  max-width: 600px;
+  margin: 40px auto 0;
+  font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.signup-btn {
+  position: relative;
+  z-index: 2;
+  background-color: #8533cd;
+  color: white;
+  border-color: #8533cd;
+  height: 45px;
+  width: 90%;
+  max-width: 300px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.15px;
+  backdrop-filter: blur(10px);
+}
+
+.signup-btn:hover {
+  background-color: #54158b;
+}
+.signup-btn:active {
+  background-color: #21003d;
+}
+
+.login-btn {
+  position: relative;
+  z-index: 2;
+  color: #8533cd;
+  background-color: transparent;
+  border-color: #8533cd;
+  height: 45px;
+  width: 90%;
+  max-width: 300px;
+  border-radius: 18px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.15px;
+  backdrop-filter: blur(10px);
+}
+
+.login-btn:hover {
+  background-color: #8533cd;
+  color: white;
+}
+
+.login-btn:active {
+  background-color: #21003d;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  position: relative;
+  z-index: 2;
+  color: white;
+  font-size: 15px;
+  flex-wrap: wrap;
+}
+
+.icons img {
+  width: 30px;
+  margin-left: 20px;
+}
+
+.courses {
+  margin-top: 20px;
+}
+
+.learners {
+  margin-top: 10px;
+}
+
+.star {
+  margin-top: 10px;
+}
+
+*/ @media (max-width: 500px) {
+  .btns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .signup-btn,
+  .login-btn {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .icons {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .container h1 {
+    font-size: 24px;
+    padding: 0 10px;
+  }
+
+  .container p {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+}
