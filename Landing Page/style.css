@@ -11,7 +11,8 @@
   position: relative;
   height: 100vh;
   background:
-    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./Hero-img.png);
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(./images/Hero-img.png);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
